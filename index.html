@@ -300,6 +300,46 @@
     .type-card h3 { font-size: 15px; font-weight: 700; color: var(--fg); margin-bottom: 6px; }
     .type-card p { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
 
+    /* ── import from a link ── */
+    .import-banner{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,var(--blue-pale),#e6eefb);border:1px solid #cfdcf5;border-radius:var(--radius-lg);padding:16px 18px;margin-bottom:20px;cursor:pointer;transition:transform .12s;}
+    .import-banner:hover{transform:translateY(-1px);}
+    .import-banner .ib-ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#5a8fc0);display:grid;place-items:center;font-size:20px;flex-shrink:0;}
+    .import-banner .ib-tx{flex:1;} .import-banner .ib-tx b{font-size:14.5px;color:var(--fg);} .import-banner .ib-tx span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;}
+    .import-banner .ib-go{font-size:13px;font-weight:600;color:var(--blue);white-space:nowrap;}
+    .imp-ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--blue),#5a8fc0);display:grid;place-items:center;font-size:24px;margin-bottom:14px;}
+    .imp-h{font-family:var(--font-display);font-size:20px;font-weight:600;margin:0 0 6px;}
+    .imp-p{font-size:13.5px;color:var(--muted);margin:0 0 18px;line-height:1.5;}
+    .imp-urlrow{display:flex;gap:10px;}
+    .imp-field{flex:1;display:flex;align-items:center;gap:9px;border:1.5px solid var(--border);border-radius:11px;padding:0 13px;background:var(--surface-2);}
+    .imp-field:focus-within{border-color:var(--green-mid);background:#fff;}
+    .imp-field svg{width:17px;height:17px;stroke:var(--muted);fill:none;stroke-width:2;flex-shrink:0;}
+    .imp-field input{flex:1;border:none;background:transparent;font-family:var(--font-body);font-size:14.5px;color:var(--fg);padding:12px 0;}
+    .imp-field input:focus{outline:none;}
+    .imp-src{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--muted);}
+    .imp-chip{display:inline-flex;align-items:center;gap:5px;background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:5px 11px;font-size:12px;}
+    .imp-or{display:flex;align-items:center;gap:12px;margin:20px 0;color:var(--muted);font-size:12px;}
+    .imp-or::before,.imp-or::after{content:'';flex:1;height:1px;background:var(--border);}
+    .imp-steps{max-width:330px;margin:16px auto 0;text-align:left;}
+    .imp-step{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--muted);padding:5px 0;}
+    .imp-step .isd{width:18px;height:18px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;display:grid;place-items:center;font-size:10px;color:transparent;}
+    .imp-step.done{color:var(--fg);} .imp-step.done .isd{background:var(--green);border-color:var(--green);color:#fff;}
+    .imp-result-banner{display:flex;align-items:center;gap:12px;background:var(--green-light);border:1px solid #cfe0d0;border-radius:13px;padding:13px 16px;margin-bottom:20px;}
+    .imp-result-banner .bi{font-size:20px;} .imp-result-banner .bt{flex:1;} .imp-result-banner .bt b{font-size:13.5px;color:var(--green);} .imp-result-banner .bt span{display:block;font-size:12px;color:var(--green-mid);margin-top:1px;word-break:break-all;}
+    .imp-result-banner .redo{font-size:12.5px;font-weight:600;color:var(--green);background:#fff;border:1px solid #cfe0d0;border-radius:9px;padding:7px 12px;cursor:pointer;white-space:nowrap;}
+    .imp-cover{height:160px;border-radius:14px;background:linear-gradient(135deg,#b8d4c0,#5a8f5d);display:grid;place-items:center;position:relative;margin-bottom:18px;}
+    .imp-cover .ce{font-size:50px;} .imp-cover .ctag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--green);font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:999px;}
+    .ai-tag{font-size:9.5px;font-weight:700;color:var(--blue);background:var(--blue-pale);padding:1px 6px;border-radius:999px;margin-left:6px;vertical-align:1px;}
+
+    /* ── per-event ticket buyers + check-in ── */
+    .back-link{display:inline-flex;align-items:center;gap:6px;background:none;border:none;color:var(--green);font-family:var(--font-body);font-size:13px;font-weight:600;cursor:pointer;padding:4px 0;margin-bottom:10px;}
+    .back-link svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2;}
+    tr.row-link{cursor:pointer;} tr.row-link:hover{background:var(--green-pale);}
+    .row-go{color:var(--muted);font-size:16px;}
+    .checkin-btn{display:inline-flex;align-items:center;gap:5px;border:1.5px solid var(--green);background:var(--surface);color:var(--green);border-radius:999px;padding:5px 12px;font-family:var(--font-body);font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;}
+    .checkin-btn svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.6;}
+    .checkin-btn.in{background:var(--green);color:#fff;border-color:var(--green);}
+    .checkin-pill{font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);}
+
     /* ─── SECTION DIVIDER ─── */
     .section-divider { margin: 28px 0 20px; display: flex; align-items: center; gap: 14px; }
     .section-divider h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color: var(--fg); white-space: nowrap; }
@@ -696,7 +736,7 @@
         My Events
         <span class="nav-badge">4</span>
       </button>
-      <button class="nav-item" id="nav-buyers" onclick="showView('buyers',this)">
+      <button class="nav-item" id="nav-buyers" onclick="showBuyersList(this)">
         <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
         Ticket Buyers
         <span class="nav-badge">32</span>
@@ -774,7 +814,7 @@
                 <td>32/50<div class="progress-bar"><div class="progress-fill" style="width:64%"></div></div></td>
                 <td class="fw-600">$640</td>
                 <td><span class="badge badge-active">Active</span></td>
-                <td><button class="action-btn" onclick="showView('buyers',document.getElementById('nav-buyers'))">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td>
+                <td><button class="action-btn" onclick="gotoBuyers('coding')">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td>
               </tr>
               <tr>
                 <td><div class="event-name-cell">Saturday Art Workshop<div class="sub">Arts & Crafts · The Creative Space</div></div></td>
@@ -783,7 +823,7 @@
                 <td>16/30<div class="progress-bar"><div class="progress-fill" style="width:53%"></div></div></td>
                 <td class="fw-600">$320</td>
                 <td><span class="badge badge-active">Active</span></td>
-                <td><button class="action-btn">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td>
+                <td><button class="action-btn" onclick="gotoBuyers('art')">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td>
               </tr>
               <tr>
                 <td><div class="event-name-cell">Austin Kids Summer Camp<div class="sub">Multi-week Camp · Discovery Center</div></div></td>
@@ -792,7 +832,7 @@
                 <td>28/60<div class="progress-bar"><div class="progress-fill" style="width:47%"></div></div></td>
                 <td class="fw-600">$1,000</td>
                 <td><span class="badge badge-active">Active</span></td>
-                <td><button class="action-btn">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td>
+                <td><button class="action-btn" onclick="gotoBuyers('camp')">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td>
               </tr>
               <tr>
                 <td><div class="event-name-cell">Summer Science Fair<div class="sub">Education · Austin Discovery Center</div></div></td>
@@ -854,10 +894,10 @@
         </div>
         <div class="card">
           <div class="card-header">
-            <div><div class="card-title">Top events by revenue</div></div>
+            <div><div class="card-title">Top events by revenue</div><div class="card-sub">Conversion = % of people who viewed the event in Sprout and bought a ticket</div></div>
           </div>
           <table>
-            <thead><tr><th>Event</th><th>Type</th><th>Tickets Sold</th><th>Revenue</th><th>Avg. ticket</th><th>Conversion</th></tr></thead>
+            <thead><tr><th>Event</th><th>Type</th><th>Tickets Sold</th><th>Revenue</th><th>Avg. ticket</th><th>View → Buy</th></tr></thead>
             <tbody>
               <tr><td class="fw-600">Austin Kids Summer Camp</td><td><span class="badge badge-camp">Summer Camp</span></td><td>28</td><td class="fw-600">$1,000</td><td class="td-muted">$35.71</td><td><span style="color:var(--green-mid); font-weight:600;">47%</span></td></tr>
               <tr><td class="fw-600">Kids Coding Camp</td><td><span class="badge badge-active">One-time</span></td><td>32</td><td class="fw-600">$640</td><td class="td-muted">$20.00</td><td><span style="color:var(--green-mid); font-weight:600;">64%</span></td></tr>
@@ -874,6 +914,13 @@
           <h1>Create a new event</h1>
           <p>Choose the type that fits your event best.</p>
         </div>
+
+        <div class="import-banner" onclick="showView('import', document.getElementById('nav-new-event'))">
+          <div class="ib-ic">🔗</div>
+          <div class="ib-tx"><b>Already have this event online?</b><span>Paste a link from Eventbrite, your website or Facebook — AI fills it in for you.</span></div>
+          <span class="ib-go">Import with AI →</span>
+        </div>
+
         <div class="type-grid">
           <div class="type-card" onclick="showView('event-single', document.getElementById('nav-new-event'))">
             <div class="emoji">🎯</div>
@@ -894,6 +941,92 @@
         <div class="info-box info-blue" style="max-width:600px;">
           <span class="icon">💡</span>
           <p>Not sure? One-time events are the easiest to start with. You can always create recurring or camp events later.</p>
+        </div>
+      </div>
+
+      <!-- ══ VIEW: IMPORT FROM A LINK ══ -->
+      <div class="view" id="view-import">
+        <div class="page-header">
+          <h1>Import from a link</h1>
+          <p>Paste an event you've already listed online — AI reads the page and fills everything in.</p>
+        </div>
+        <div class="card card-body" style="max-width:720px;">
+
+          <!-- A: paste -->
+          <div id="imp-paste">
+            <div class="imp-ic">🔗</div>
+            <h2 class="imp-h">Import from a link</h2>
+            <p class="imp-p">We'll pull in the name, date, time, venue, price, description and cover image — you review before publishing.</p>
+            <div class="imp-urlrow">
+              <div class="imp-field">
+                <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>
+                <input id="imp-url" type="text" value="eventbrite.com/e/kids-coding-camp-summer-2025" placeholder="Paste your event URL…"/>
+              </div>
+              <button class="btn btn-primary" onclick="scanImport()">
+                <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" style="width:16px;height:16px;"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8z"/></svg>
+                Scan with AI
+              </button>
+            </div>
+            <div class="imp-src">Works with
+              <span class="imp-chip">🎟️ Eventbrite</span>
+              <span class="imp-chip">🌐 Your website</span>
+              <span class="imp-chip">📘 Facebook events</span>
+              <span class="imp-chip">📷 Instagram</span>
+            </div>
+            <div class="imp-or">or</div>
+            <button class="btn btn-ghost" style="width:100%;" onclick="showView('event-single', document.getElementById('nav-new-event'))">Fill in manually instead</button>
+          </div>
+
+          <!-- B: loading -->
+          <div id="imp-loading" style="display:none; text-align:center; padding:14px 0;">
+            <div class="ai-spinner" style="width:42px;height:42px;border-width:4px;margin:0 auto 16px;"></div>
+            <h2 class="imp-h" style="text-align:center;">Reading the page…</h2>
+            <p class="imp-p" id="imp-loadurl" style="text-align:center;margin-bottom:6px;">eventbrite.com/e/kids-coding-camp-summer-2025</p>
+            <div class="imp-steps">
+              <div class="imp-step" id="ist1"><span class="isd">✓</span>Fetching the page</div>
+              <div class="imp-step" id="ist2"><span class="isd">✓</span>Extracting name, date &amp; venue</div>
+              <div class="imp-step" id="ist3"><span class="isd">✓</span>Pulling price &amp; description</div>
+              <div class="imp-step" id="ist4"><span class="isd">✓</span>Grabbing the cover image</div>
+            </div>
+          </div>
+
+          <!-- C: imported, review & edit -->
+          <div id="imp-result" style="display:none;">
+            <div class="imp-result-banner">
+              <span class="bi">✨</span>
+              <div class="bt"><b>Imported with AI — review &amp; edit</b><span id="imp-srclink">eventbrite.com/e/kids-coding-camp-summer-2025</span></div>
+              <button class="redo" onclick="resetImport()">Change link</button>
+            </div>
+
+            <div class="imp-cover"><span class="ctag">✨ AI-pulled cover</span><span class="ce">💻</span></div>
+
+            <div class="form-grid">
+              <div class="form-group span2"><label>Event name <span class="ai-tag">AI</span></label><input type="text" value="Kids Coding Camp — Summer Edition"/></div>
+              <div class="form-group"><label>Date <span class="ai-tag">AI</span></label><input type="date" value="2025-07-14"/></div>
+              <div class="form-group"><label>Category <span class="ai-tag">AI</span></label><select><option>Arts &amp; Crafts</option><option selected>Education</option><option>Sports</option><option>Outdoor</option></select></div>
+              <div class="form-group"><label>Start time <span class="ai-tag">AI</span></label><input type="time" value="10:00"/></div>
+              <div class="form-group"><label>End time <span class="ai-tag">AI</span></label><input type="time" value="14:00"/></div>
+              <div class="form-group span2"><label>Venue / Location <span class="ai-tag">AI</span></label><input type="text" value="Riverside Community Hall, Austin TX"/></div>
+              <div class="form-group span2"><label>Description <span class="ai-tag">AI</span></label><textarea>A hands-on coding camp for kids aged 7–12. Learn programming basics through fun games and creative projects — no experience needed. Bring a packed lunch!</textarea></div>
+              <div class="form-group"><label>Ticket price <span class="ai-tag">AI</span></label><div class="input-prefix"><span>$</span><input type="number" value="20"/></div></div>
+              <div class="form-group"><label>Age range <span class="ai-tag">AI</span></label><input type="text" value="7–12 years"/></div>
+            </div>
+
+            <div class="info-box info-amber" style="margin-top:16px;">
+              <span class="icon">⚠️</span>
+              <p><strong>2 fields need your input</strong> — we couldn't find <strong>max capacity</strong> or an <strong>early-bird price</strong> on the page. Add them below before publishing.</p>
+            </div>
+            <div class="form-grid" style="margin-top:14px;">
+              <div class="form-group"><label>Max capacity</label><input type="number" placeholder="e.g. 50"/></div>
+              <div class="form-group"><label>Early-bird price (optional)</label><div class="input-prefix"><span>$</span><input type="number" placeholder="15"/></div></div>
+            </div>
+
+            <div class="row mt-24" style="gap:10px;">
+              <button class="btn btn-primary" style="padding:12px 24px; font-size:14px;"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg> Publish Event</button>
+              <button class="btn btn-ghost" style="padding:12px 20px;">Save as Draft</button>
+            </div>
+          </div>
+
         </div>
       </div>
 
@@ -1268,9 +1401,9 @@
           <table>
             <thead><tr><th>Event</th><th>Type</th><th>Date</th><th>Tickets</th><th>Revenue</th><th>Status</th><th>Actions</th></tr></thead>
             <tbody>
-              <tr><td><div class="event-name-cell">Kids Coding Camp<div class="sub">Education · Riverside Hall</div></div></td><td><span class="badge badge-active">One-time</span></td><td class="td-muted">Jun 14</td><td>32/50<div class="progress-bar"><div class="progress-fill" style="width:64%"></div></div></td><td class="fw-600">$640</td><td><span class="badge badge-active">Active</span></td><td><button class="action-btn" onclick="showView('buyers',document.getElementById('nav-buyers'))">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td></tr>
-              <tr><td><div class="event-name-cell">Saturday Art Workshop<div class="sub">Arts & Crafts · The Creative Space</div></div></td><td><span class="badge badge-recurring">Recurring</span></td><td class="td-muted">Every Sat</td><td>16/30<div class="progress-bar"><div class="progress-fill" style="width:53%"></div></div></td><td class="fw-600">$320</td><td><span class="badge badge-active">Active</span></td><td><button class="action-btn">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td></tr>
-              <tr><td><div class="event-name-cell">Austin Kids Summer Camp<div class="sub">Multi-week · Discovery Center</div></div></td><td><span class="badge badge-camp">Summer Camp</span></td><td class="td-muted">Jul 7 – Aug 15</td><td>28/60<div class="progress-bar"><div class="progress-fill" style="width:47%"></div></div></td><td class="fw-600">$1,000</td><td><span class="badge badge-active">Active</span></td><td><button class="action-btn">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td></tr>
+              <tr><td><div class="event-name-cell">Kids Coding Camp<div class="sub">Education · Riverside Hall</div></div></td><td><span class="badge badge-active">One-time</span></td><td class="td-muted">Jun 14</td><td>32/50<div class="progress-bar"><div class="progress-fill" style="width:64%"></div></div></td><td class="fw-600">$640</td><td><span class="badge badge-active">Active</span></td><td><button class="action-btn" onclick="gotoBuyers('coding')">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td></tr>
+              <tr><td><div class="event-name-cell">Saturday Art Workshop<div class="sub">Arts & Crafts · The Creative Space</div></div></td><td><span class="badge badge-recurring">Recurring</span></td><td class="td-muted">Every Sat</td><td>16/30<div class="progress-bar"><div class="progress-fill" style="width:53%"></div></div></td><td class="fw-600">$320</td><td><span class="badge badge-active">Active</span></td><td><button class="action-btn" onclick="gotoBuyers('art')">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td></tr>
+              <tr><td><div class="event-name-cell">Austin Kids Summer Camp<div class="sub">Multi-week · Discovery Center</div></div></td><td><span class="badge badge-camp">Summer Camp</span></td><td class="td-muted">Jul 7 – Aug 15</td><td>28/60<div class="progress-bar"><div class="progress-fill" style="width:47%"></div></div></td><td class="fw-600">$1,000</td><td><span class="badge badge-active">Active</span></td><td><button class="action-btn" onclick="gotoBuyers('camp')">Buyers</button><span class="sep">·</span><button class="action-btn">Edit</button></td></tr>
               <tr><td><div class="event-name-cell">Summer Science Fair<div class="sub">Education · Austin Discovery Center</div></div></td><td><span class="badge badge-active">One-time</span></td><td class="td-muted">Jul 5</td><td>0/40<div class="progress-bar"><div class="progress-fill" style="width:0%"></div></div></td><td class="fw-600 td-muted">$0</td><td><span class="badge badge-draft">Draft</span></td><td><button class="action-btn">Publish</button><span class="sep">·</span><button class="action-btn">Edit</button></td></tr>
               <tr><td><div class="event-name-cell">Spring Music Recital<div class="sub">Music · Lincoln Elementary</div></div></td><td><span class="badge badge-active">One-time</span></td><td class="td-muted">May 18</td><td>28/28<div class="progress-bar"><div class="progress-fill" style="width:100%;background:var(--muted)"></div></div></td><td class="fw-600">$280</td><td><span class="badge badge-ended">Ended</span></td><td><button class="action-btn">Report</button></td></tr>
             </tbody>
@@ -1280,39 +1413,48 @@
 
       <!-- ══ VIEW: TICKET BUYERS ══ -->
       <div class="view" id="view-buyers">
-        <div class="page-header"><h1>Ticket Buyers</h1><p>Kids Coding Camp · Jun 14, 2025</p></div>
-        <div style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:22px 26px; margin-bottom:20px; display:flex; align-items:center; justify-content:space-between; box-shadow:var(--shadow);">
-          <div>
-            <div style="font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;">Kids Coding Camp</div>
-            <div style="display:flex;gap:32px;">
-              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;">32</div><div style="font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:2px;">Tickets Sold</div></div>
-              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;">$640</div><div style="font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:2px;">Revenue</div></div>
-              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;">18</div><div style="font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:2px;">Remaining</div></div>
-              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;">64%</div><div style="font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:2px;">Sold Out</div></div>
-            </div>
-          </div>
-          <div style="display:flex;gap:10px;align-self:flex-start;">
-            <button class="btn btn-ghost"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Export CSV</button>
-            <button class="btn btn-secondary">Message all buyers</button>
+        <!-- STATE A: pick an event -->
+        <div id="buyers-list">
+          <div class="page-header"><h1>Ticket Buyers</h1><p>Pick an event to see who bought tickets and check people in at the door.</p></div>
+          <div class="card">
+            <div class="card-header"><div><div class="card-title">Your events</div><div class="card-sub">Tap an event to view its buyers</div></div></div>
+            <table>
+              <thead><tr><th>Event</th><th>Type</th><th>Date</th><th>Sold</th><th>Revenue</th><th>Checked in</th><th></th></tr></thead>
+              <tbody>
+                <tr class="row-link" onclick="openBuyers('coding')"><td><div class="event-name-cell">Kids Coding Camp<div class="sub">Education · Riverside Hall</div></div></td><td><span class="badge badge-active">One-time</span></td><td class="td-muted">Jun 14</td><td>32/50</td><td class="fw-600">$640</td><td class="td-muted" id="ci-coding">0 / 32</td><td class="row-go">›</td></tr>
+                <tr class="row-link" onclick="openBuyers('art')"><td><div class="event-name-cell">Saturday Art Workshop<div class="sub">Arts &amp; Crafts · The Creative Space</div></div></td><td><span class="badge badge-recurring">Recurring</span></td><td class="td-muted">Every Sat</td><td>16/30</td><td class="fw-600">$320</td><td class="td-muted" id="ci-art">0 / 16</td><td class="row-go">›</td></tr>
+                <tr class="row-link" onclick="openBuyers('camp')"><td><div class="event-name-cell">Austin Kids Summer Camp<div class="sub">Multi-week Camp · Discovery Center</div></div></td><td><span class="badge badge-camp">Summer Camp</span></td><td class="td-muted">Jul 7 – Aug 15</td><td>28/60</td><td class="fw-600">$1,000</td><td class="td-muted" id="ci-camp">0 / 28</td><td class="row-go">›</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
-        <div class="card">
-          <div class="card-header">
-            <div><div class="card-title">Buyers</div><div class="card-sub">30 confirmed · 2 pending</div></div>
-            <input type="text" placeholder="Search buyers…" style="width:200px;padding:7px 12px;font-size:13px;"/>
+
+        <!-- STATE B: one event's buyers + door check-in -->
+        <div id="buyers-detail" style="display:none;">
+          <button class="back-link" onclick="backToBuyersList()"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>All events</button>
+          <div class="page-header"><h1 id="bd-title">Kids Coding Camp</h1><p id="bd-sub">One-time · Jun 14, 2025</p></div>
+          <div style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:22px 26px; margin-bottom:20px; display:flex; align-items:center; justify-content:space-between; box-shadow:var(--shadow);">
+            <div style="display:flex;gap:32px;">
+              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;" id="bd-sold">32</div><div class="checkin-pill" style="margin-top:2px;">Tickets Sold</div></div>
+              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;" id="bd-rev">$640</div><div class="checkin-pill" style="margin-top:2px;">Revenue</div></div>
+              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;" id="bd-rem">18</div><div class="checkin-pill" style="margin-top:2px;">Remaining</div></div>
+              <div><div style="font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;color:var(--green);" id="bd-checkin">0 / 32</div><div class="checkin-pill" style="margin-top:2px;">Checked in</div></div>
+            </div>
+            <div style="display:flex;gap:10px;align-self:flex-start;">
+              <button class="btn btn-ghost"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Export CSV</button>
+              <button class="btn btn-secondary">Message all buyers</button>
+            </div>
           </div>
-          <table>
-            <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Tickets</th><th>Session / Week</th><th>Amount Paid</th><th>Date</th><th>Status</th></tr></thead>
-            <tbody>
-              <tr><td><div class="avatar-cell"><div class="av">JM</div>Jessica Martinez</div></td><td class="td-muted">jessica.m@gmail.com</td><td class="td-muted">(512) 555-0121</td><td>2</td><td class="td-muted">—</td><td class="fw-600">$40.00</td><td class="td-muted">May 28</td><td><span class="badge badge-confirmed">Confirmed</span></td></tr>
-              <tr><td><div class="avatar-cell"><div class="av">RK</div>Rachel Kim</div></td><td class="td-muted">rkim@icloud.com</td><td class="td-muted">(512) 555-0188</td><td>1</td><td class="td-muted">—</td><td class="fw-600">$20.00</td><td class="td-muted">May 30</td><td><span class="badge badge-confirmed">Confirmed</span></td></tr>
-              <tr><td><div class="avatar-cell"><div class="av">TP</div>Tom Patterson</div></td><td class="td-muted">tpatterson@outlook.com</td><td class="td-muted">(512) 555-0143</td><td>3</td><td class="td-muted">—</td><td class="fw-600">$60.00</td><td class="td-muted">Jun 1</td><td><span class="badge badge-confirmed">Confirmed</span></td></tr>
-              <tr><td><div class="avatar-cell"><div class="av">AL</div>Amanda Lee</div></td><td class="td-muted">amanda.lee@gmail.com</td><td class="td-muted">(512) 555-0167</td><td>2</td><td class="td-muted">—</td><td class="fw-600">$40.00</td><td class="td-muted">Jun 2</td><td><span class="badge badge-confirmed">Confirmed</span></td></tr>
-              <tr><td><div class="avatar-cell"><div class="av">MC</div>Mike Chen</div></td><td class="td-muted">mchen@gmail.com</td><td class="td-muted">(512) 555-0109</td><td>1</td><td class="td-muted">—</td><td class="fw-600">$20.00</td><td class="td-muted">Jun 3</td><td><span class="badge badge-pending">Pending</span></td></tr>
-              <tr><td><div class="avatar-cell"><div class="av">SW</div>Stephanie Walsh</div></td><td class="td-muted">s.walsh@yahoo.com</td><td class="td-muted">(512) 555-0134</td><td>2</td><td class="td-muted">—</td><td class="fw-600">$40.00</td><td class="td-muted">Jun 4</td><td><span class="badge badge-confirmed">Confirmed</span></td></tr>
-              <tr><td><div class="avatar-cell"><div class="av">DN</div>David Nguyen</div></td><td class="td-muted">d.nguyen@gmail.com</td><td class="td-muted">(512) 555-0156</td><td>1</td><td class="td-muted">—</td><td class="fw-600">$20.00</td><td class="td-muted">Jun 5</td><td><span class="badge badge-pending">Pending</span></td></tr>
-            </tbody>
-          </table>
+          <div class="card">
+            <div class="card-header">
+              <div><div class="card-title">Buyers</div><div class="card-sub" id="bd-status">7 buyers</div></div>
+              <input type="text" placeholder="Search buyers…" style="width:200px;padding:7px 12px;font-size:13px;"/>
+            </div>
+            <table>
+              <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Tickets</th><th>Amount Paid</th><th>Date</th><th>Status</th><th>Door check-in</th></tr></thead>
+              <tbody id="bd-rows"></tbody>
+            </table>
+          </div>
         </div>
       </div>
 
@@ -1539,6 +1681,7 @@
     dashboard: 'Dashboard',
     sales: 'Sales & Analytics',
     'new-event': 'Create Event',
+    'import': 'Import from a Link',
     'event-single': 'New One-time Event',
     'event-recurring': 'New Recurring Event',
     'event-camp': 'New Summer Camp',
@@ -1577,6 +1720,95 @@
     document.getElementById('main-app').style.display = 'flex';
     showView(viewId, document.getElementById('nav-' + viewId));
   }
+
+  // ─── Import from a link (prototype: simulated AI scrape) ───
+  function scanImport() {
+    const url = document.getElementById('imp-url').value || 'your event link';
+    document.getElementById('imp-loadurl').textContent = url;
+    document.getElementById('imp-srclink').textContent = url;
+    document.getElementById('imp-paste').style.display = 'none';
+    document.getElementById('imp-result').style.display = 'none';
+    document.getElementById('imp-loading').style.display = 'block';
+    ['ist1','ist2','ist3','ist4'].forEach(id => document.getElementById(id).classList.remove('done'));
+    const t = [400, 900, 1500, 2050];
+    ['ist1','ist2','ist3','ist4'].forEach((id, i) => setTimeout(() => document.getElementById(id).classList.add('done'), t[i]));
+    setTimeout(() => {
+      document.getElementById('imp-loading').style.display = 'none';
+      document.getElementById('imp-result').style.display = 'block';
+    }, 2550);
+  }
+  function resetImport() {
+    document.getElementById('imp-result').style.display = 'none';
+    document.getElementById('imp-paste').style.display = 'block';
+  }
+
+  // ─── Ticket buyers (per-event) + door check-in ───
+  const EVENTS = {
+    coding: { title:'Kids Coding Camp', sub:'One-time · Jun 14, 2025', sold:32, rev:'$640', rem:18, buyers:[
+      ['Jessica Martinez','jessica.m@gmail.com','(512) 555-0121',2,'$40.00','May 28','Confirmed'],
+      ['Rachel Kim','rkim@icloud.com','(512) 555-0188',1,'$20.00','May 30','Confirmed'],
+      ['Tom Patterson','tpatterson@outlook.com','(512) 555-0143',3,'$60.00','Jun 1','Confirmed'],
+      ['Amanda Lee','amanda.lee@gmail.com','(512) 555-0167',2,'$40.00','Jun 2','Confirmed'],
+      ['Mike Chen','mchen@gmail.com','(512) 555-0109',1,'$20.00','Jun 3','Pending'],
+      ['Stephanie Walsh','s.walsh@yahoo.com','(512) 555-0134',2,'$40.00','Jun 4','Confirmed'],
+      ['David Nguyen','d.nguyen@gmail.com','(512) 555-0156',1,'$20.00','Jun 5','Pending'] ] },
+    art: { title:'Saturday Art Workshop', sub:'Recurring · Every Sat', sold:16, rev:'$320', rem:14, buyers:[
+      ['Olivia Brooks','olivia.b@gmail.com','(512) 555-0211',1,'$20.00','Jun 1','Confirmed'],
+      ['Priya Patel','priya.p@gmail.com','(512) 555-0233',2,'$40.00','Jun 3','Confirmed'],
+      ['Marcus Chen','marcus.c@gmail.com','(512) 555-0241',1,'$20.00','Jun 6','Confirmed'],
+      ['Grace Kim','grace.k@icloud.com','(512) 555-0259',2,'$40.00','Jun 7','Pending'] ] },
+    camp: { title:'Austin Kids Summer Camp', sub:'Summer Camp · Jul 7 – Aug 15', sold:28, rev:'$1,000', rem:32, buyers:[
+      ['Sarah Park','sarah.park@gmail.com','(512) 555-0301',1,'$250.00','May 20','Confirmed'],
+      ['Daniel Reed','d.reed@gmail.com','(512) 555-0318',2,'$500.00','May 22','Confirmed'],
+      ['Nadia Hassan','n.hassan@yahoo.com','(512) 555-0326',1,'$275.00','May 25','Confirmed'],
+      ['Ben Carter','ben.c@outlook.com','(512) 555-0334',1,'$250.00','Jun 1','Pending'] ] }
+  };
+  let currentEvent = null;
+
+  function initials(n){ return n.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase(); }
+
+  function openBuyers(key){
+    const ev = EVENTS[key]; if(!ev) return;
+    currentEvent = key;
+    document.getElementById('bd-title').textContent = ev.title;
+    document.getElementById('bd-sub').textContent = ev.sub;
+    document.getElementById('bd-sold').textContent = ev.sold;
+    document.getElementById('bd-rev').textContent = ev.rev;
+    document.getElementById('bd-rem').textContent = ev.rem;
+    document.getElementById('bd-status').textContent = ev.buyers.length + ' buyers';
+    document.getElementById('bd-rows').innerHTML = ev.buyers.map((b,i)=>{
+      const badge = b[6]==='Confirmed' ? 'badge-confirmed' : 'badge-pending';
+      return `<tr data-i="${i}">
+        <td><div class="avatar-cell"><div class="av">${initials(b[0])}</div>${b[0]}</div></td>
+        <td class="td-muted">${b[1]}</td><td class="td-muted">${b[2]}</td>
+        <td>${b[3]}</td><td class="fw-600">${b[4]}</td><td class="td-muted">${b[5]}</td>
+        <td><span class="badge ${badge}">${b[6]}</span></td>
+        <td><button class="checkin-btn" onclick="toggleCheckin(this)"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>Check in</span></button></td>
+      </tr>`;
+    }).join('');
+    updateCheckinCount();
+    document.getElementById('buyers-list').style.display = 'none';
+    document.getElementById('buyers-detail').style.display = 'block';
+  }
+  function backToBuyersList(){
+    document.getElementById('buyers-detail').style.display = 'none';
+    document.getElementById('buyers-list').style.display = 'block';
+  }
+  function toggleCheckin(btn){
+    btn.classList.toggle('in');
+    btn.querySelector('span').textContent = btn.classList.contains('in') ? 'Checked in' : 'Check in';
+    updateCheckinCount();
+  }
+  function updateCheckinCount(){
+    const ev = EVENTS[currentEvent]; if(!ev) return;
+    const inCount = document.querySelectorAll('#bd-rows .checkin-btn.in').length;
+    document.getElementById('bd-checkin').textContent = inCount + ' / ' + ev.sold;
+    const lc = document.getElementById('ci-' + currentEvent);
+    if(lc) lc.textContent = inCount + ' / ' + ev.sold;
+  }
+  // entry points
+  function showBuyersList(nav){ showView('buyers', nav); backToBuyersList(); }
+  function gotoBuyers(key){ showView('buyers', document.getElementById('nav-buyers')); openBuyers(key); }
 
   // ─── AI image generation (prototype: simulated) ───
   function setImgMode(key, mode, btn) {
